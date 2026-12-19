@@ -23,9 +23,9 @@ body{
     padding: 0;
     margin: 0;
     font-size: 1.3rem;
-    color:rgba(188, 108, 37, 1);
+    color:var(--textcolor);
     background: var(--themecolor);
-    font-family: "Montserrat", "Noto Sans TC", sans-serif;
+    font-family: "Montserrat", "Noto Sans TC", sans-serif;/*設定字型優先採用順序*/
 }
 
 ::selection{
@@ -35,7 +35,7 @@ body{
 
 a{
     text-decoration: none;
-    color: rgba(188, 108, 37, 1);
+    color:var(--textcolor);
     display: inline-block;
 }
 
@@ -106,6 +106,13 @@ nav a{
 }
 
 .swiper-slide img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.swiper-slide video{
     display: block;
     width: 100%;
     height: 100%;
@@ -188,14 +195,14 @@ article{
 
 .card .imgbox{
 	width:100%;
-    aspect-ratio: 3/2;
+    aspect-ratio: 3/2; /*比例3:2*/
 	overflow:hidden;
 }
 
 .card img{
     display: block;
 	width:100%;
-    height:100%;
+    height: 100%;
     object-fit: cover;
 }
 
